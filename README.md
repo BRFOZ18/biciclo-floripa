@@ -1,6 +1,6 @@
 🚲 Biciclo Floripa
 
-O aplicativo é desenvolvido pelo aluno Bruno Cesar Miranda de Moura para o Mão na Massa 2 da disciplina de Programação de Dispositivos Móveis do IFSC.
+O aplicativo é desenvolvido por Bruno Cesar Miranda de Moura para o Mão na Massa 2 da disciplina de Programação de Dispositivos Móveis do IFSC.
 
 ✨ Proposta
 
