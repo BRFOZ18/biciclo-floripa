@@ -30,6 +30,3 @@ Os dados são fictícios e foram criados como demonstração.
 
 Após essas etapas, o primeiro acesso com a internet é a conclusão do cache, o aplicativo permite consultar os dados offline.
 
-Vídeo de apresentação
-
-Link do vídeo: 
