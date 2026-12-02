@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nome": "Apoio Pedal Centro",
+    "tipo": "Oficina",
+    "bairro": "Centro",
+    "endereco": "Rua Lagoinha, 100",
+    "descricao": "Ponto de apoio com manutenção de bicicletas, regulagem de freios e calibragem de pneus.",
+    "horario": "Segunda a sexta, das 8h às 18h"
+  },
+  {
+    "id": 2,
+    "nome": "Parada do Ciclista",
+    "tipo": "Hidratação e descanso",
+    "bairro": "Trindade",
+    "endereco": "Rua Urubici B, 200",
+    "descricao": "Espaço para descanso durante o pedal, com água e local para apoiar a bicicleta.",
+    "horario": "Diariamente, das 7h às 19h"
+  },
+  {
+    "id": 3,
+    "nome": "Bicicletário Continental",
+    "tipo": "Estacionamento de bicicletas",
+    "bairro": "Estreito",
+    "endereco": "Rua Praiana, 300",
+    "descricao": "Bicicletário para estacionar a bicicleta. O ciclista deve levar seu próprio cadeado.",
+    "horario": "Diariamente, das 6h às 22h"
+  },
+  {
+    "id": 4,
+    "nome": "Oficina Pedal Lagoa",
+    "tipo": "Oficina",
+    "bairro": "Lagoa da Conceição",
+    "endereco": "Rua Pitanga, 400",
+    "descricao": "Oficina com serviços de troca de câmaras de ar, reparo de pneus e ajustes básicos.",
+    "horario": "Segunda a sábado, das 9h às 17h"
+  }
+]
